@@ -1,0 +1,14 @@
+<RevitAddIns>
+    <AddIn Type="Application">
+        <Name>RevitExportDataBatch</Name>
+        <Assembly>RevitExportDataBatch\RevitExportDataBatch.dll</Assembly>
+        <AddInId>951A2767-11D1-4621-899C-EAD050C1FBF2</AddInId>
+        <FullClassName>RevitExportDataBatch.Application</FullClassName>
+        <VendorId>Development</VendorId>
+        <VendorDescription></VendorDescription>
+    </AddIn>
+    <ManifestSettings>
+        <UseRevitContext>False</UseRevitContext>
+        <ContextName>RevitExportDataBatch</ContextName>
+    </ManifestSettings>
+</RevitAddIns>
