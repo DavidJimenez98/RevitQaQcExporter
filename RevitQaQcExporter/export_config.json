@@ -1,0 +1,94 @@
+{
+  "projectCode": "PRJ001",
+  "discipline": "Architecture",
+  "rulesVersion": "1.0",
+  "outputBasePath": "C:\\RevitQAExports",
+  "ndiParameters": [
+    "NDI_Status",
+    "NDI_Classification",
+    "NDI_Code",
+    "NDI_Category",
+    "NDI_Subcategory"
+  ],
+  "generalParameters": [
+    "Comments",
+    "Mark",
+    "Description",
+    "Type Comments",
+    "Keynote",
+    "Manufacturer",
+    "Model",
+    "URL"
+  ],
+  "budgetParameters": [
+    "Cost",
+    "Budget_Code",
+    "Unit_Price",
+    "Assembly_Code",
+    "Uniformat_Code"
+  ],
+  "browserPrintGroupNames": [
+    "01 - PRINT SHEETS",
+    "02 - CONSTRUCTION DOCUMENTS",
+    "PRINT",
+    "CD SET",
+    "ISSUE"
+  ],
+  "officialLevels": [
+    "Level 1",
+    "Level 2",
+    "Level 3",
+    "Level 4",
+    "Roof",
+    "Basement",
+    "Penthouse"
+  ],
+  "officialGrids": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "officialWorksets": [
+    "A-Architectural",
+    "S-Structure",
+    "M-Mechanical",
+    "E-Electrical",
+    "P-Plumbing",
+    "F-Fire Protection",
+    "I-Interiors",
+    "Shared Levels and Grids",
+    "Site",
+    "Links"
+  ],
+  "requiredScopeBoxes": [
+    "Building A",
+    "Building B",
+    "Building C",
+    "Site",
+    "Parking"
+  ],
+  "requiredSheetParameters": [
+    "Sheet Number",
+    "Sheet Name",
+    "Drawn By",
+    "Checked By",
+    "Approved By",
+    "Sheet Issue Date",
+    "Project Number",
+    "Project Name"
+  ],
+  "criticalWarningIds": [
+    "e9f48c5f-7474-4d8f-b7e6-d3c6e3b5e5f3",
+    "d4e6f8a2-1234-5678-90ab-cdef12345678",
+    "a1b2c3d4-5678-90ab-cdef-1234567890ab"
+  ]
+}

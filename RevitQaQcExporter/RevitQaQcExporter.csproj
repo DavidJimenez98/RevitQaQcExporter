@@ -1,0 +1,45 @@
+<Project Sdk="Nice3point.Revit.Sdk/6.1.2">
+
+    <PropertyGroup>
+        <AssemblyName>RevitQaQcExporter</AssemblyName>
+        <RootNamespace>RevitQaQcExporter</RootNamespace>
+        <Product>Revit QA/QC Exporter</Product>
+        <Description>Export raw QA/QC database from Revit models for external analysis in Python, Power BI and Excel.</Description>
+        <DeployAddin>true</DeployAddin>
+        <LaunchRevit>true</LaunchRevit>
+        <IsRepackable>false</IsRepackable>
+        <EnableDynamicLoading>true</EnableDynamicLoading>
+        <Configurations>Debug.R22;Debug.R23;Debug.R24;Debug.R25;Debug.R26</Configurations>
+        <Configurations>$(Configurations);Release.R22;Release.R23;Release.R24;Release.R25;Release.R26</Configurations>
+        <!-- net8.0-windows (R25+): SDK adds implicit usings; ambiguities resolved in GlobalUsings.cs -->
+        <UseWindowsForms Condition="$(Configuration.Contains('R25')) or $(Configuration.Contains('R26'))">true</UseWindowsForms>
+        <UseWPF          Condition="$(Configuration.Contains('R25')) or $(Configuration.Contains('R26'))">true</UseWPF>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Revit Platform -->
+        <PackageReference Include="Nice3point.Revit.Toolkit" Version="$(RevitVersion).*" />
+        <PackageReference Include="Nice3point.Revit.Extensions" Version="$(RevitVersion).*" />
+        <PackageReference Include="Nice3point.Revit.Api.RevitAPI" Version="$(RevitVersion).*" />
+        <PackageReference Include="Nice3point.Revit.Api.RevitAPIUI" Version="$(RevitVersion).*" />
+
+        <!-- JSON Serialization -->
+        <!-- net48 (R22-R24): System.Text.Json not in framework, must be referenced explicitly -->
+        <!-- net8.0-windows (R25+): System.Text.Json is part of the runtime — explicit reference causes version conflict -->
+        <PackageReference Condition="!($(Configuration.Contains('R25')) or $(Configuration.Contains('R26')))" Include="System.Text.Json" Version="8.0.5" />
+
+        <!-- net48 (R22-R24): explicit GAC references — no implicit usings injected -->
+        <Reference Condition="!($(Configuration.Contains('R25')) or $(Configuration.Contains('R26')))" Include="System.Windows.Forms" />
+        <Reference Condition="!($(Configuration.Contains('R25')) or $(Configuration.Contains('R26')))" Include="PresentationCore" />
+        <Reference Condition="!($(Configuration.Contains('R25')) or $(Configuration.Contains('R26')))" Include="WindowsBase" />
+
+        <!-- Development References -->
+        <PackageReference Include="JetBrains.Annotations" Version="2025.2.4" PrivateAssets="all" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Resource Include="Resources\Icons\RibbonIcon16.png" />
+        <Resource Include="Resources\Icons\RibbonIcon32.png" />
+    </ItemGroup>
+
+</Project>

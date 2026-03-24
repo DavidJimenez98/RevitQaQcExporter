@@ -1,0 +1,14 @@
+<RevitAddIns>
+    <AddIn Type="Application">
+        <Name>RevitQaQcExporter</Name>
+        <Assembly>RevitQaQcExporter\RevitQaQcExporter.dll</Assembly>
+        <AddInId>1C1C4E67-0C8F-461E-AB5B-CFF64EE5B2DF</AddInId>
+        <FullClassName>RevitQaQcExporter.Application</FullClassName>
+        <VendorId>Development</VendorId>
+        <VendorDescription></VendorDescription>
+    </AddIn>
+    <ManifestSettings>
+        <UseRevitContext>False</UseRevitContext>
+        <ContextName>RevitQaQcExporter</ContextName>
+    </ManifestSettings>
+</RevitAddIns>

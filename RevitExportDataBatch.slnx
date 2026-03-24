@@ -11,5 +11,5 @@
     <BuildType Name="Release.R25" />
     <BuildType Name="Release.R26" />
   </Configurations>
-  <Project Path="RevitExportDataBatch/RevitExportDataBatch.csproj" />
+  <Project Path="RevitQaQcExporter/RevitQaQcExporter.csproj" />
 </Solution>
